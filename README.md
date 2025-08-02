@@ -1,6 +1,6 @@
 # Calculadora Web
 
-Uma calculadora simples e elegante desenvolvida com HTML, CSS e JavaScript.
+Uma calculadora simples e elegante desenvolvida com HTML, CSS e JavaScript. Desenvolvida com Amazon Q Developer cli durante o HackTown 2025.
 
 ## Funcionalidades
 
